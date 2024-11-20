@@ -6,9 +6,7 @@ Este proyecto busca integrar el gateway Yeastar TG800 con la plataforma **VAPI.A
 
 
 
----
-
-#### Requisitos Previos
+## Requisitos Previos
 
 1. **Hardware y Software**:
    - Gateway **Yeastar TG800**.
@@ -29,8 +27,9 @@ Este proyecto busca integrar el gateway Yeastar TG800 con la plataforma **VAPI.A
 
 ---
 
-#### Configuración en el Yeastar TG800
-##### 1. Configuración del TG800
+## Configuración en el Yeastar TG800
+
+#### 1. Configuración del TG800
 
 Entramos a `System` -> `LAN Settings` para habilitar el acceso por `SSH` y configuramos la IP del dispositivo.
 
