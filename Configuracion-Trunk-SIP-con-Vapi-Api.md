@@ -24,6 +24,7 @@ Este proyecto busca integrar el gateway Yeastar TG800 con la plataforma **VAPI.A
    - Acceso al TG800 vía SSH.
    - Herramienta de conexión SSH (como `ssh` o `scp`).
    - Editor de texto (como `vim` o `nano`).
+   - Cliente http (como `curl` o `postman`)
 
 ## Configuración VAPI ai
 
@@ -36,9 +37,27 @@ Este proyecto busca integrar el gateway Yeastar TG800 con la plataforma **VAPI.A
 
 Una vez registrado tienes que obtener tu API_KEY
 
-API_KEY:XXXXX
+
 
 ```bash
+# Reemplaza aqui tu apikey
+
+API_KEY=XXXXX-XXXXX
+
+curl -X POST https://vapi.api/credential \\
+-H "Content-Type: application/json" \\
+-H "Authorization: Bearer $API_KEY" \\
+-d '{
+    "provider": "byo-sip-trunk",
+    "name": "servisofts",
+    "gateways": [
+        {
+            "ip": "your-gateway-id" # la ip publica de tu gateway
+        }
+    ]
+}'
+
+
 
 ```
 
