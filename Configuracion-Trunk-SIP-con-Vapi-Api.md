@@ -52,14 +52,19 @@ curl -X POST https://vapi.api/credential \\
     "name": "servisofts",
     "gateways": [
         {
-            "ip": "your-gateway-id" # la ip publica de tu gateway
+            "ip": "your-gateway-id"
         }
     ]
 }'
 
 
-
 ```
+
+El resultado de esto seria al siguiente
+
+`json
+{}
+`
 
 
 
