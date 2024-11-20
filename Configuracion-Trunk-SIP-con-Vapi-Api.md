@@ -29,7 +29,18 @@ Este proyecto busca integrar el gateway Yeastar TG800 con la plataforma **VAPI.A
 
 #### Url: [https://vapi.ai/](https://vapi.ai/)
 
+![image](https://github.com/user-attachments/assets/46756d09-ec5b-4315-add9-73685a7511d8)
 
+![image](https://github.com/user-attachments/assets/d45e4768-3e22-466f-af8a-dd9c79c32908)
+
+
+Una vez registrado tienes que obtener tu API_KEY
+
+API_KEY:XXXXX
+
+```bash
+
+```
 
 
 
