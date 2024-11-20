@@ -1,10 +1,9 @@
-### Proyecto de Integración de Yeastar TG800 con VAPI usando SIP
-
----
-
-#### Descripción del Proyecto
+## Introducción
 
 Este proyecto busca integrar el gateway Yeastar TG800 con la plataforma **VAPI.AI** utilizando el protocolo SIP para el manejo de llamadas. A través de esta configuración, se establecerá una conexión confiable y persistente que permita gestionar las llamadas mediante las configuraciones definidas en los archivos del dispositivo.
+
+![image](https://github.com/user-attachments/assets/ef223953-4c73-44e2-b196-e35d69794ccd)
+
 
 ---
 
