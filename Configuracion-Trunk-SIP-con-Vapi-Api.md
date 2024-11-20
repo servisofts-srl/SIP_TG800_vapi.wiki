@@ -62,10 +62,39 @@ curl -X POST https://vapi.api/credential \\
 
 El resultado de esto seria al siguiente
 
-`json
-{}
-`
+```json
+{
 
+}
+```
+
+Con la resuesta anterior arma el siguiente curl
+
+```bash
+# Reemplaza aqui tu apikey
+
+API_KEY=XXXXX-XXXXX
+
+curl -X POST <https://api.ai/phone-number> \\
+-H "Content-Type: application/json" \\
+-H "Authorization: Bearer your-private-key" \\
+-d '{
+    "provider": "byo-phone-number",
+    "name": "SIP Number",
+    "number": "your-sip-phone-number",
+    "numberE164CheckEnabled": false,
+    "credentialId": "your-credential-id-which-you-got-from-previous-step"
+}'
+
+```
+
+El resultado de esto seria al siguiente
+
+```json
+{
+
+}
+```
 
 
 ## Configuración en el Yeastar TG800
