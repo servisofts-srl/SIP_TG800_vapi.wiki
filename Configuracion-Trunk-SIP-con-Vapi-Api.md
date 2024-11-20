@@ -25,7 +25,6 @@ Este proyecto busca integrar el gateway Yeastar TG800 con la plataforma **VAPI.A
    - Herramienta de conexión SSH (como `ssh` o `scp`).
    - Editor de texto (como `vim` o `nano`).
 
----
 
 ## Configuración en el Yeastar TG800
 
