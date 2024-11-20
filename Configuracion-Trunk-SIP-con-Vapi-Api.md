@@ -34,7 +34,7 @@ Este proyecto busca integrar el gateway Yeastar TG800 con la plataforma **VAPI.A
 
 Entramos a `System` -> `LAN Settings` para habilitar el acceso por `SSH` y configuramos la IP del dispositivo.
 
-![alt text](img/config_lan.png)
+![alt text](../img/config_lan.png)
 
 Ahora vamos a `Gateway` -> `VoIP Trunk`.
 ![alt text](img/add_sip_trunk.png)
