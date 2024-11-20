@@ -84,5 +84,4 @@ Presionamos la tecla `Esc` seguido de `:wq`, y luego presionamos `Enter` para gu
 - Creamos la ruta desde el SIM hasta las SIP.
 - Probamos una llamada.
 
-By: **Servisofts SRL**,  
-**Ricardo Paz Demiquel**.
+**Servisofts SRL**,  
