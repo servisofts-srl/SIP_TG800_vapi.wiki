@@ -166,4 +166,13 @@ Presionamos la tecla `Esc` seguido de `:wq`, y luego presionamos `Enter` para gu
 - Creamos la ruta desde el SIM hasta las SIP.
 - Probamos una llamada.
 
+
+## Costo de la integración
+
+|#|descripcion|precio|
+|-|-|-|
+|1|Integración completa|Bs. 9000|
+
 **Servisofts SRL**,  
+
+
