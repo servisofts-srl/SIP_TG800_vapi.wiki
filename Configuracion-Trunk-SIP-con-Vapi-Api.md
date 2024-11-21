@@ -86,15 +86,15 @@ Con la resuesta anterior arma el siguiente curl
 
 API_KEY=XXXXX-XXXXX
 
-curl -X POST <https://api.ai/phone-number> \\
--H "Content-Type: application/json" \\
--H "Authorization: Bearer your-private-key" \\
+curl -X POST https://api.vapi.ai/phone-number \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer your-private-key" \
 -d '{
     "provider": "byo-phone-number",
-    "name": "SIP Number",
-    "number": "your-sip-phone-number",
+    "name": "rudddy",
+    "number": "75666929",
     "numberE164CheckEnabled": false,
-    "credentialId": "your-credential-id-which-you-got-from-previous-step"
+    "credentialId": "ede40398-990e-4bd3-b76b-539516c0f180XX"
 }'
 
 ```
