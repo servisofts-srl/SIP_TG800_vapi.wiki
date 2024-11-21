@@ -87,15 +87,12 @@ Con la resuesta anterior arma el siguiente curl
 API_KEY=XXXXX-XXXXX
 
 curl -X POST https://api.vapi.ai/phone-number \
--H "Content-Type: application/json" \
--H "Authorization: Bearer your-private-key" \
--d '{
-    "provider": "byo-phone-number",
-    "name": "rudddy",
-    "number": "75666929",
-    "numberE164CheckEnabled": false,
-    "credentialId": "ede40398-990e-4bd3-b76b-539516c0f180XX"
-}'
+     -H "Authorization: Bearer $API_KEY" \
+     -H "Content-Type: application/json" \
+     -d '{
+            "provider": "vapi",
+            "sipUri": "sip:servisofts123@sip.vapi.ai"
+        }'
 
 ```
 
@@ -103,7 +100,12 @@ El resultado de esto seria al siguiente
 
 ```json
 {
-
+    "id": "0d7bb455-3ecf-4ccf-9e54-480ce08389b7",
+    "orgId": "9b9a0d26-8c86-456d-8bb2-a6c5bc5b6401",
+    "createdAt": "2024-11-21T22:25:18.634Z",
+    "updatedAt": "2024-11-21T22:25:18.634Z",
+    "sipUri": "sip:servisofts123@sip.vapi.ai",
+    "provider": "vapi"
 }
 ```
 
