@@ -64,7 +64,19 @@ curl -X POST https://api.vapi.ai/credential \
 El resultado de esto seria al siguiente
 
 ```json
-{"id":"ede40398-990e-4bd3-b76b-539516c0f180","orgId":"9b9a0d26-8c86-456d-8bb2-a6c5bc5b6401","provider":"byo-sip-trunk","createdAt":"2024-11-21T22:16:21.774Z","updatedAt":"2024-11-21T22:16:21.774Z","gateways":[{"ip":"demo.ibrokers.cloud"}],"name":"servisofts"}
+{
+    "id": "ede40398-990e-4bd3-b76b-539516c0f180",
+    "orgId": "9b9a0d26-8c86-456d-8bb2-a6c5bc5b6401",
+    "provider": "byo-sip-trunk",
+    "createdAt": "2024-11-21T22:16:21.774Z",
+    "updatedAt": "2024-11-21T22:16:21.774Z",
+    "gateways": [
+        {
+            "ip": "demo.ibrokers.cloud"
+        }
+    ],
+    "name": "servisofts"
+}
 ```
 
 Con la resuesta anterior arma el siguiente curl
