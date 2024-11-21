@@ -42,20 +42,21 @@ Una vez registrado tienes que obtener tu API_KEY
 ```bash
 # Reemplaza aqui tu apikey
 
-API_KEY=XXXXX-XXXXX
+API_KEY="XXX-XXX"
 
-curl -X POST https://vapi.api/credential \\
--H "Content-Type: application/json" \\
--H "Authorization: Bearer $API_KEY" \\
+curl -X POST https://api.vapi.ai/credential \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer $API_KEY" \
 -d '{
     "provider": "byo-sip-trunk",
     "name": "servisofts",
     "gateways": [
         {
-            "ip": "your-gateway-id"
+            "ip": "demo.ibrokers.cloud"
         }
     ]
 }'
+
 
 
 ```
