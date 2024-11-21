@@ -174,6 +174,11 @@ Presionamos la tecla `Esc` seguido de `:wq`, y luego presionamos `Enter` para gu
 |1|16/11/2024|Primer Inicial|Bs. 2700|✅|
 |2|21/11/2024|Pago Final|Bs. 6300|✅|
 
+
+
+
+![inicial](https://github.com/user-attachments/assets/112a3558-e608-406e-ab77-7bee4234990e)
+![final](https://github.com/user-attachments/assets/6265a052-583d-4cd6-a569-76a578440cc9)
+
+
 **Servisofts SRL**,  
-
-
