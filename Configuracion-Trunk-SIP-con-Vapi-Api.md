@@ -169,10 +169,10 @@ Presionamos la tecla `Esc` seguido de `:wq`, y luego presionamos `Enter` para gu
 
 ## Costo de la integración
 
-|Pago|fecha|descripcion|precio|
-|-|-|-|-|
-|1|16/11/2024|Primer Inicial|Bs. 2700|
-|2|21/11/2024|Pago Final|Bs. 6300|
+|Pago|fecha|descripcion|precio|estado|
+|-|-|-|-|-|
+|1|16/11/2024|Primer Inicial|Bs. 2700|✅|
+|2|21/11/2024|Pago Final|Bs. 6300|✅|
 
 **Servisofts SRL**,  
 
