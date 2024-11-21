@@ -42,7 +42,7 @@ Una vez registrado tienes que obtener tu API_KEY
 ```bash
 # Reemplaza aqui tu apikey
 
-API_KEY="XXX-XXX"
+API_KEY="XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
 
 curl -X POST https://api.vapi.ai/credential \
 -H "Content-Type: application/json" \
@@ -52,7 +52,7 @@ curl -X POST https://api.vapi.ai/credential \
     "name": "servisofts",
     "gateways": [
         {
-            "ip": "demo.ibrokers.cloud"
+            "ip": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
         }
     ]
 }'
@@ -65,14 +65,14 @@ El resultado de esto seria al siguiente
 
 ```json
 {
-    "id": "ede40398-990e-4bd3-b76b-539516c0f180",
-    "orgId": "9b9a0d26-8c86-456d-8bb2-a6c5bc5b6401",
+    "id": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+    "orgId": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
     "provider": "byo-sip-trunk",
     "createdAt": "2024-11-21T22:16:21.774Z",
     "updatedAt": "2024-11-21T22:16:21.774Z",
     "gateways": [
         {
-            "ip": "demo.ibrokers.cloud"
+            "ip": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
         }
     ],
     "name": "servisofts"
@@ -84,14 +84,14 @@ Con la resuesta anterior arma el siguiente curl
 ```bash
 # Reemplaza aqui tu apikey
 
-API_KEY=XXXXX-XXXXX
+API_KEY=XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
 
 curl -X POST https://api.vapi.ai/phone-number \
      -H "Authorization: Bearer $API_KEY" \
      -H "Content-Type: application/json" \
      -d '{
             "provider": "vapi",
-            "sipUri": "sip:servisofts123@sip.vapi.ai"
+            "sipUri": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
         }'
 
 ```
@@ -100,8 +100,8 @@ El resultado de esto seria al siguiente
 
 ```json
 {
-    "id": "0d7bb455-3ecf-4ccf-9e54-480ce08389b7",
-    "orgId": "9b9a0d26-8c86-456d-8bb2-a6c5bc5b6401",
+    "id": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+    "orgId": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
     "createdAt": "2024-11-21T22:25:18.634Z",
     "updatedAt": "2024-11-21T22:25:18.634Z",
     "sipUri": "sip:servisofts123@sip.vapi.ai",
