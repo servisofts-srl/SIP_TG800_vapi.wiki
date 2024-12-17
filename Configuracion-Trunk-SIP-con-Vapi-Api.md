@@ -183,6 +183,9 @@ Presionamos la tecla `Esc` seguido de `:wq`, y luego presionamos `Enter` para gu
 
 ## Se apago la llamada entrante.
 
+Para apagarla lo cambiamos a GSM8 por el momento. Porfavor cuando alguien lo modifique cambie aqui.
+
+
 ![image](https://github.com/user-attachments/assets/50d03718-9c35-451b-babc-31344ee74fd8)
 
 
