@@ -181,4 +181,9 @@ Presionamos la tecla `Esc` seguido de `:wq`, y luego presionamos `Enter` para gu
 ![final](https://github.com/user-attachments/assets/6265a052-583d-4cd6-a569-76a578440cc9)
 
 
+## Se apago la llamada entrante.
+
+![image](https://github.com/user-attachments/assets/50d03718-9c35-451b-babc-31344ee74fd8)
+
+
 **Servisofts SRL**,  
